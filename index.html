@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Alice Vicente | Developer</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <meta name="theme-color" content="#100d17">
+
+    <meta name="description"
+        content="Portfólio de Alice Vicente. Formação em programação para games e desenvolvimento web.">
+
+  <!-- Ícones das redes sociais -->
+    <link 
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+
+  <body>
+
+<!-- EFEITOS VISUAIS -->
+
+    
+<!-- TELA DE INICIALIZAÇÃO -->
+
+<div class="boot-screen" id="boot-screen"
+     aria-hidden="true">
+
+    <div class="boot-content">
+
+        <div class="boot-logo">
+            AV<span>_</span>
+        </div>
+
+        <div class="boot-subtitle">
+            PORTFOLIO SYSTEM
+        </div>
+
+        <div class="boot-track">
+            <div id="boot-progress"></div>
+        </div>
+
+        <div class="boot-status" id="boot-status">
+            Initializing system...
+        </div>
+
+    </div>
+
+    <div class="boot-version">
+        ALICE VICENTE / V.1.0
+    </div>
+
+</div>
+
+    <!-- PROGRESSO DE ROLAGEM -->
+    <div class="scroll-progress" aria-hidden="true">
+      <div id="scroll-progress-bar"></div>
+    </div>
+
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <div class="particles" id="particles" aria-hidden="true"></div>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+      <nav class="container navbar">
+        <a href="#inicio" class="logo">
+          <strong>Alice</strong> Vicente<span></span>
+        </a>
+
+        <div class="nav-links" id="primary-navigation">
+          <a href="#stacks">Stacks</a>
+          <a href="#formacao">Formação</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contato">Contato</a>
+        </div>
+
+        <div class="nav-socials">
+          <!-- INSTAGRAM -->
+          <a
+            href="https://www.instagram.com/alicezinhavc?gwpx=bm1lY2o5ZTdoMzZq"
+            class="social-instagram"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <!-- DISCORD -->
+          <a
+            href="https://discord.com/users/1327397686155939840"
+            class="social-discord"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Discord"
+          >
+            <i class="fa-brands fa-discord"></i>
+          </a>
+
+          <!-- WHATSAPP -->
+          <a
+            href="https://wa.me/5519996870110"
+            class="social-whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+          <!-- GITHUB -->
+          <a
+            href="https://github.com/alicezinhavc/alicezinhavc"
+            class="social-github"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+
+        <button
+          class="menu-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <i data-lucide="menu"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- APRESENTAÇÃO PRINCIPAL -->
+
+      <section class="hero" id="inicio">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="hero-tags">
+              <span>Web Developer</span>
+              <span>Game Dev</span>
+            </div>
+
+            <h1>Do universo dos games ao <span>mundo web.</span></h1>
+
+            <p>
+              Transformando curiosidade em conhecimento e conhecimento em
+              código. Uma jornada em constante evolução.
+            </p>
+
+            <a href="#sobre" class="primary-button">
+              Conheça minha jornada
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+
+            <div class="hero-status">
+              <span></span>
+              Atualmente em formação
+            </div>
+          </div>
+
+          <!-- TERMINAL INTERATIVO -->
+
+          <div class="terminal-scene">
+            <div class="sphere"></div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+
+            <span class="star star-one">✦</span>
+            <span class="star star-two">✧</span>
+
+            <div class="floating-tag tag-react">{ REACT }</div>
+
+            <div class="floating-tag tag-java">{ JAVA }</div>
+
+            <div class="floating-tag tag-games">{ LUA + C++ }</div>
+
+            <div class="terminal">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+
+                <span>alice@portfolio:~</span>
+              </div>
+
+              <div class="terminal-body">
+
+    <div class="terminal-prompt">
+        <span class="username">alice@web</span>:~$
+        <span id="command">sobre</span>
+        <span class="cursor"></span>
+    </div>
+
+    <div id="terminal-output" aria-live="polite">
+        Nome: Alice Vicente<br>
+        Origem: programação para games<br>
+        Caminho atual: desenvolvimento web
+    </div>
+
+    <div class="terminal-buttons">
+        <button type="button" class="active" data-command="sobre">
+            sobre
+        </button>
+
+        <button type="button" data-command="stacks">
+            stacks
+        </button>
+
+        <button type="button" data-command="formacao">
+            formação
+        </button>
+    </div>
+
+    <!-- COMANDOS INTERATIVOS -->
+
+    <form class="terminal-input-form" id="terminal-input-form">
+
+        <span>~$</span>
+
+        <input
+            type="text"
+            id="terminal-input"
+            placeholder="Digite help..."
+            aria-label="Comando do terminal"
+            autocomplete="off"
+            spellcheck="false"
+            maxlength="50"
+        >
+
+        <button type="submit" aria-label="Executar comando">
+            ↵
+        </button>
+
+    </form>
+
+</div>
+</div>
+</div>
+
+
+
+
+      </section>
+
+      <!-- SOBRE E TECNOLOGIAS -->
+
+      <section class="container about-section" id="sobre">
+        <div class="about-grid">
+          <!-- COLUNA ESQUERDA -->
+
+          <aside class="stacks-column" id="stacks">
+            <div class="section-label">&lt; TECH STACK /&gt;</div>
+
+            <div class="stacks-panel" id="stacks-panel">
+              <!-- Gerado pelo JavaScript anterior -->
+            </div>
+          </aside>
+
+          <!-- COLUNA DIREITA -->
+
+          <div class="about-content">
+            <div class="section-label">APRESENTAÇÃO</div>
+
+            <h2>
+              Olá! Eu me chamo
+              <span>Alice Vicente.</span>
+            </h2>
+
+            <h3>Entre a lógica dos games e as possibilidades da web.</h3>
+
+            <p>
+             Minha trajetória na tecnologia começou em 2016, no universo dos games, onde descobri minha paixão pela programação e pelo 
+             desenvolvimento de projetos. O que inicialmente surgiu como curiosidade se tornou um interesse cada vez maior por entender 
+             como os sistemas funcionam e como transformar ideias em experiências interativas.
+
+
+            </p>
+
+            <p>
+             Ao longo dessa jornada, tive contato com linguagens como C++, Java e Lua, desenvolvendo meu raciocínio lógico, minha criatividade
+             e minha capacidade de resolver problemas.
+            </p>
+
+            <p>
+              Atualmente, estou direcionando minha carreira para o desenvolvimento web, explorando novas tecnologias, 
+              primorando minhas habilidades e buscando construir soluções que unam funcionalidade, criatividade e uma boa 
+              experiência para o usuário.
+            </p>
+
+            <p>
+              Sou movida pela curiosidade, pela vontade de aprender e pelo desejo de evoluir constantemente. Acredito que a programação 
+              vai muito além de escrever código: é uma ferramenta para transformar ideias em realidade, superar desafios e criar novas 
+              possibilidades.
+            </p>
+
+            <div class="code-quote">
+              <span class="code-comment"> // Minha filosofia </span>
+
+              <pre><span class="code-keyword">while</span> (learning) {
+    <span class="code-function">keepBuilding</span>();
+}</pre>
+            </div>
+
+            <div class="about-status">
+              <div>
+                <i data-lucide="gamepad-2"></i>
+
+                <span>
+                  <strong>Game Development</strong>
+                  Formação em programação
+                </span>
+              </div>
+
+              <div>
+                <i data-lucide="code-2"></i>
+
+                <span>
+                  <strong>Web Development</strong>
+                  Em formação
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAIXA DE TECNOLOGIAS -->
+
+      <section class="technology-strip">
+        <div class="container strip-content">
+          <i class="devicon-cplusplus-plain" title="C++"></i>
+
+          <i class="devicon-java-plain" title="Java"></i>
+
+          <i class="devicon-lua-plain" title="Lua"></i>
+
+          <i class="devicon-html5-plain" title="HTML5"></i>
+
+          <i class="devicon-css3-plain" title="CSS3"></i>
+
+          <i class="devicon-javascript-plain" title="JavaScript"></i>
+
+          <i class="devicon-react-original" title="React"></i>
+
+          <i class="devicon-github-original" title="GitHub"></i>
+        </div>
+      </section>
+
+      <!-- FORMAÇÃO -->
+
+      <section class="container education-section" id="formacao">
+        <div class="section-label centered">MINHA TRAJETÓRIA</div>
+
+        <h2 class="section-heading">Conhecimento em <span>evolução.</span></h2>
+
+        <div class="education-grid">
+          <article class="education-card">
+            <div class="education-top">
+              <i data-lucide="gamepad-2"></i>
+
+              <span>01 / GAMES</span>
+            </div>
+
+            <h3>Programação para Games</h3>
+
+            <p>
+              Minha base na programação. Uma formação voltada ao universo dos
+              jogos e à lógica de desenvolvimento.
+            </p>
+
+            <div class="education-languages">
+              <i class="devicon-cplusplus-plain"></i>
+              <i class="devicon-java-plain"></i>
+              <i class="devicon-lua-plain"></i>
+            </div>
+
+            <div class="education-bottom">Formação em games</div>
+          </article>
+
+          <article class="education-card">
+            <div class="education-top">
+              <i data-lucide="monitor"></i>
+
+              <span>02 / WEB</span>
+            </div>
+
+            <h3>Desenvolvimento Web</h3>
+
+            <p>
+              Meu caminho atual, explorando interfaces, tecnologias web e novas
+              possibilidades de criação.
+            </p>
+
+            <div class="education-languages">
+              <i class="devicon-html5-plain"></i>
+              <i class="devicon-css3-plain"></i>
+              <i class="devicon-javascript-plain"></i>
+              <i class="devicon-react-original"></i>
+            </div>
+
+            <div class="education-bottom">
+              <span class="small-dot"></span>
+              Em formação
+            </div>
+          </article>
+        </div>
+
+        
+
+      <!-- DEV LAB — PROJETOS -->
+      <section class="container lab-section" id="projetos">
+
+    <div class="section-label centered">
+        &lt; DEV LAB /&gt;
+    </div>
+
+    <h2 class="section-heading">
+        Ideias em <span>construção.</span>
+    </h2>
+
+    <p class="lab-description">
+        Um espaço para experimentar, aprender
+        e transformar ideias em código.
+    </p>
+
+    <div class="lab-grid">
+
+        <!-- QUESTLOG -->
+
+        <article class="lab-card">
+
+            <div class="lab-preview quest-preview">
+
+                <div class="project-window">
+
+                    <div class="window-title">
+                        QUEST LOG / PLAYER 01
+                    </div>
+
+                    <div class="quest-level">
+                        LEVEL 04 — 320 XP
+                    </div>
+
+                    <div class="xp-bar">
+                        <span></span>
+                    </div>
+
+                    <div class="quest-task completed">
+                        ✓ Daily study
+                    </div>
+
+                    <div class="quest-task">
+                        ◇ Complete challenge
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="lab-content">
+
+                <span class="project-number">PROJECT_01</span>
+
+                <h3>QuestLog</h3>
+
+                <p>
+                    Um gerenciador de estudos inspirado em RPG,
+                    com missões, níveis, experiência e conquistas.
+                </p>
+
+                <div class="project-tags">
+                    <span>JavaScript</span>
+                    <span>CSS</span>
+                    <span>LocalStorage</span>
+                </div>
+
+                <div class="project-status">
+                    <span></span>
+                    Planejado
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- PIXELFORGE -->
+
+        <article class="lab-card">
+
+            <div class="lab-preview pixel-preview">
+
+                <div class="project-window">
+
+                    <div class="window-title">
+                        PIXEL FORGE / EDITOR
+                    </div>
+
+                    <div class="pixel-art" id="pixel-art"></div>
+
+                    <div class="pixel-palette">
+                        <span style="--pixel: #a855f7"></span>
+                        <span style="--pixel: #ec4899"></span>
+                        <span style="--pixel: #38bdf8"></span>
+                        <span style="--pixel: #ffffff"></span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="lab-content">
+
+                <span class="project-number">PROJECT_02</span>
+
+                <h3>PixelForge</h3>
+
+                <p>
+                    Um editor de pixel art no navegador,
+                    voltado à criação de sprites para jogos.
+                </p>
+
+                <div class="project-tags">
+                    <span>JavaScript</span>
+                    <span>Canvas API</span>
+                </div>
+
+                <div class="project-status">
+                    <span></span>
+                    Planejado
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- ECHO DUNGEON -->
+
+        <article class="lab-card">
+
+            <div class="lab-preview dungeon-preview">
+
+                <div class="project-window">
+
+                    <div class="window-title">
+                        LUA / GAME ENGINE
+                    </div>
+
+                    <pre class="project-code"><span>function</span> love.update(dt)
+    player:move(dt)
+    world:update(dt)
+<span>end</span></pre>
+
+                    <div class="engine-status">
+                        // Game loop initialized
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="lab-content">
+
+                <span class="project-number">PROJECT_03</span>
+
+                <h3>Echo Dungeon</h3>
+
+                <p>
+                    Um jogo 2D de exploração de masmorras,
+                    com inimigos, combate e progressão.
+                </p>
+
+                <div class="project-tags">
+                    <span>Lua</span>
+                    <span>LÖVE2D</span>
+                </div>
+
+                <div class="project-status">
+                    <span></span>
+                    Planejado
+                </div>
+
+            </div>
+
+        </article>
+
+        <!-- DEVSPACE -->
+
+        <article class="lab-card">
+
+            <div class="lab-preview devspace-preview">
+
+                <div class="project-window">
+
+                    <div class="window-title">
+                        DEVSPACE / WORKSPACE
+                    </div>
+
+                    <div class="workspace-item">
+                        &lt;/&gt; Code snippets
+                    </div>
+
+                    <div class="workspace-item">
+                        ◇ Study notes
+                    </div>
+
+                    <div class="workspace-item">
+                        ⌘ Search resources...
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="lab-content">
+
+                <span class="project-number">PROJECT_04</span>
+
+                <h3>DevSpace</h3>
+
+                <p>
+                    Uma central pessoal para organizar códigos,
+                    anotações e referências de programação.
+                </p>
+
+                <div class="project-tags">
+                    <span>React</span>
+                    <span>Supabase</span>
+                </div>
+
+                <div class="project-status">
+                    <span></span>
+                    Planejado
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    
+
+      </section>
+    </main>
+
+    <!-- CONTATO E RODAPÉ -->
+
+
+
+<footer class="footer" id="contato">
+
+    <div class="container footer-grid">
+
+        <!-- COLUNA ESQUERDA -->
+
+        <div class="footer-main">
+
+            <div class="section-label">
+                LET'S CONNECT
+            </div>
+
+            <h2>
+                Bora construir algo
+                <span>incrível?</span>
+            </h2>
+
+            <!-- LINK DO WHATSAPP -->
+
+            <a class="hello-link"
+               href="https://wa.me/5519996870110"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Vamos conversar?
+
+            </a>
+
+        </div>
+
+        <!-- COLUNA DIREITA -->
+
+        <div class="footer-info">
+
+            <div class="section-label">
+                INFORMAÇÕES
+            </div>
+
+            <h3>Alice Vicente</h3>
+
+            <!-- SEU E-MAIL -->
+
+            <a class="footer-email"
+               href="mailto:alicezinhavc@gmail.com">
+
+                <i class="fa-regular fa-envelope"></i>
+
+                <span>alicezinhavc@gmail.com</span>
+
+            </a>
+
+            <p>Web & Game Development</p>
+
+            <!-- NAVEGAÇÃO -->
+
+            <div class="footer-links">
+
+                <a href="#stacks">Stacks</a>
+
+                <a href="#formacao">Formação</a>
+
+                <a href="#projetos">Projetos</a>
+
+            </div>
+
+            <!-- REDES SOCIAIS -->
+
+            <div class="footer-socials">
+
+                <!-- INSTAGRAM -->
+
+                <a href="https://www.instagram.com/alicezinhavc?gwpx=bm1lY2o5ZTdoMzZq"
+                   class="social-instagram"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Instagram">
+
+                    <i class="fa-brands fa-instagram"></i>
+
+                </a>
+
+                <!-- DISCORD -->
+
+                <a href="https://discord.com/users/1327397686155939840"
+                   class="social-discord"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Discord">
+
+                    <i class="fa-brands fa-discord"></i>
+
+                </a>
+
+                <!-- WHATSAPP -->
+
+                <a href="https://wa.me/5519996870110"
+                   class="social-whatsapp"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="WhatsApp">
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+                <!-- GITHUB -->
+
+                <a href="https://github.com/alicezinhavc/alicezinhavc"
+                   class="social-github"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PARTE INFERIOR -->
+
+    <div class="container footer-bottom">
+
+        <span>
+            <strong>Alice</strong> Vicente
+        </span>
+
+        <p>
+            © <span id="year"></span>
+            Todos os direitos reservados.
+        </p>
+
+    </div>
+
+</footer>
+
+    
+
+<!-- EASTER EGG — PIXEL HUNT -->
+
+<dialog class="secret-game" id="secret-game"
+        aria-labelledby="game-title">
+
+    <div class="game-header">
+
+        <span>SECRET MODULE / 001</span>
+
+        <button id="game-close"
+                aria-label="Fechar jogo">
+            ×
+        </button>
+
+    </div>
+
+    <div class="game-content">
+
+        <div class="game-label">
+            ACHIEVEMENT UNLOCKED
+        </div>
+
+        <h2 id="game-title">
+            Pixel<span>Hunt</span>
+        </h2>
+
+        <p class="game-description">
+            Você encontrou um módulo secreto.
+            Capture 10 cristais em 15 segundos.
+        </p>
+
+        <div class="game-stats">
+
+            <div>
+                CRISTAIS
+                <strong>
+                    <span id="game-score">0</span>/10
+                </strong>
+            </div>
+
+            <div>
+                TEMPO
+                <strong>
+                    <span id="game-time">15</span>s
+                </strong>
+            </div>
+
+            <div>
+                RECORDE
+                <strong id="game-record">0</strong>
+            </div>
+
+        </div>
+
+        <div class="game-arena" id="game-arena">
+
+            <button class="game-crystal"
+                    id="game-crystal"
+                    aria-label="Capturar cristal"
+                    hidden>
+
+                <svg viewBox="0 0 30 30"
+                     aria-hidden="true">
+
+                    <path
+                        d="M15 1 27 10 22 24
+                           15 29 8 24 3 10Z"
+                        fill="#a855f7"
+                    />
+
+                    <path
+                        d="M15 1 15 29 3 10Z"
+                        fill="#d8b4fe"
+                    />
+
+                    <path
+                        d="M15 1 27 10 15 13 3 10Z"
+                        fill="#e9d5ff"
+                    />
+
+                </svg>
+
+            </button>
+
+        </div>
+
+        <p class="game-message"
+           id="game-message"
+           aria-live="polite">
+
+            Aguardando início da missão...
+
+        </p>
+
+        <button class="game-start" id="game-start">
+            Iniciar missão
+        </button>
+
+        <div class="game-credit">
+            // A little piece of my game dev journey.
+        </div>
+
+    </div>
+
+</dialog>
+
+    <script src="script.js" defer></script>
+
+    <script>
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    </script>
+
+  </body>
+</html>
